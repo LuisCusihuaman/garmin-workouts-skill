@@ -1,5 +1,5 @@
 ---
-name: garmin-workouts
+name: garmin-workouts-skill
 description: Create and automate Garmin Connect strength workouts from training plans or routine documents using the local Garmin automation script and browser tooling. Use when you needs to map exercises to Garmin's catalog, inject the Garmin automation script, create or verify strength workouts in Garmin Connect, or troubleshoot the Garmin workout automation flow.
 ---
 
